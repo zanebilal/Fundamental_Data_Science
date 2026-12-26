@@ -1,0 +1,3302 @@
+[
+  {
+    "order_id": "O0001",
+    "cust_id": "C040",
+    "product_id": "P009",
+    "quantity": 1,
+    "order_date": "2026-08-07",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0002",
+    "cust_id": "C010",
+    "product_id": "P007",
+    "quantity": 1,
+    "order_date": "2026-09-09",
+    "shipping": {
+      "mode": "standard",
+      "fee": 700
+    }
+  },
+  {
+    "order_id": "O0003",
+    "cust_id": "C052",
+    "product_id": "P003",
+    "quantity": 1,
+    "order_date": "2026-03-16",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0004",
+    "cust_id": "C004",
+    "product_id": "P019",
+    "quantity": 2,
+    "order_date": "2026-09-26",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0005",
+    "cust_id": " C060",
+    "product_id": "P013",
+    "quantity": 1,
+    "order_date": "2026-01-31",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0006",
+    "cust_id": "C021",
+    "product_id": "P018",
+    "quantity": 1,
+    "order_date": "2026-09-03",
+    "shipping": {
+      "mode": "standard",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0007",
+    "cust_id": "C008",
+    "product_id": "P005",
+    "quantity": 2,
+    "order_date": "2026-08-04",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0008",
+    "cust_id": "C060",
+    "product_id": "P010",
+    "quantity": 1,
+    "order_date": "2026-06-01",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0009",
+    "cust_id": "C014",
+    "product_id": "P009",
+    "quantity": 2,
+    "order_date": "2026-06-19",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0010",
+    "cust_id": "C063",
+    "product_id": "P034",
+    "quantity": 1,
+    "order_date": "2026-04-20",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0011",
+    "cust_id": "C040",
+    "product_id": "P002",
+    "quantity": 1,
+    "order_date": "2026-04-13",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0012",
+    "cust_id": "C011",
+    "product_id": "P024",
+    "quantity": 4,
+    "order_date": "2026-02-12",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0013",
+    "cust_id": "C002",
+    "product_id": "P024",
+    "quantity": 5,
+    "order_date": "2026-06-11",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0014",
+    "cust_id": "C030",
+    "product_id": "P013",
+    "quantity": 1,
+    "order_date": "2026-07-23",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0015",
+    "cust_id": "C041",
+    "product_id": "P035",
+    "quantity": 1,
+    "order_date": "2026-09-14",
+    "shipping": {
+      "mode": "standard",
+      "fee": 550
+    }
+  },
+  {
+    "order_id": "O0016",
+    "cust_id": "C030",
+    "product_id": "P030",
+    "quantity": 2,
+    "order_date": "2026-09-18",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0017",
+    "cust_id": "C019",
+    "product_id": "P011",
+    "quantity": 2,
+    "order_date": "2026-06-10",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0018",
+    "cust_id": "C017",
+    "product_id": "P025",
+    "quantity": 2,
+    "order_date": "2026-09-29",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0019",
+    "cust_id": "C049",
+    "product_id": "P013",
+    "quantity": 1,
+    "order_date": "2026-05-18",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0020",
+    "cust_id": "C049",
+    "product_id": "P031",
+    "quantity": 1,
+    "order_date": "2026-09-10",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0021",
+    "cust_id": "C039",
+    "product_id": "P035",
+    "quantity": 1,
+    "order_date": "2026-06-30",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0022",
+    "cust_id": "C030",
+    "product_id": "P018",
+    "quantity": 2,
+    "order_date": "2026-08-30",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0023",
+    "cust_id": "C042",
+    "product_id": "P010",
+    "quantity": 2,
+    "order_date": "2026-08-25",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0024",
+    "cust_id": "C015",
+    "product_id": "P014",
+    "quantity": 1,
+    "order_date": "2026-06-11",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0025",
+    "cust_id": "C056",
+    "product_id": "P005",
+    "quantity": 2,
+    "order_date": "2026-06-15",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0026",
+    "cust_id": "C018",
+    "product_id": "P004",
+    "quantity": 1,
+    "order_date": "2026-05-17",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0027",
+    "cust_id": "C013",
+    "product_id": "P013",
+    "quantity": 1,
+    "order_date": "2026-04-18",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0028",
+    "cust_id": "C002",
+    "product_id": "P002",
+    "quantity": 2,
+    "order_date": "2026-07-09",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0029",
+    "cust_id": "C043",
+    "product_id": "P007",
+    "quantity": 1,
+    "order_date": "2026-06-04",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0030",
+    "cust_id": "C055",
+    "product_id": "P022",
+    "quantity": 5,
+    "order_date": "2026-08-30",
+    "shipping": {
+      "mode": "standard",
+      "fee": 550
+    }
+  },
+  {
+    "order_id": "O0031",
+    "cust_id": "C007",
+    "product_id": "P023",
+    "quantity": 6,
+    "order_date": "2026-09-14",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0032",
+    "cust_id": "C067",
+    "product_id": "P028",
+    "quantity": 1,
+    "order_date": "2026-08-23",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0033",
+    "cust_id": "C049",
+    "product_id": "P013",
+    "quantity": 1,
+    "order_date": "2026-08-16",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0034",
+    "cust_id": "C047",
+    "product_id": "P026",
+    "quantity": 5,
+    "order_date": "2026-09-22",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0035",
+    "cust_id": "C003",
+    "product_id": "P028",
+    "quantity": 2,
+    "order_date": "2026-08-08",
+    "shipping": {
+      "mode": "express",
+      "fee": 750
+    }
+  },
+  {
+    "order_id": "O0036",
+    "cust_id": "C007",
+    "product_id": "P031",
+    "quantity": 1,
+    "order_date": "2026-09-04",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0037",
+    "cust_id": "C048",
+    "product_id": "P008",
+    "quantity": 1,
+    "order_date": "2026-07-14",
+    "shipping": {
+      "mode": "express",
+      "fee": 700
+    }
+  },
+  {
+    "order_id": "O0038",
+    "cust_id": "C057",
+    "product_id": "P015",
+    "quantity": 1,
+    "order_date": "2026-05-31",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0039",
+    "cust_id": "C062",
+    "product_id": "P001",
+    "quantity": 1,
+    "order_date": "2026-04-04",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0040",
+    "cust_id": "c064 ",
+    "product_id": "P023",
+    "quantity": 2,
+    "order_date": "2026-05-18",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0041",
+    "cust_id": "C018",
+    "product_id": "P013",
+    "quantity": 1,
+    "order_date": "2026-08-30",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0042",
+    "cust_id": "C024",
+    "product_id": "P020",
+    "quantity": 4,
+    "order_date": "2026-05-19",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0043",
+    "cust_id": "C059",
+    "product_id": "P036",
+    "quantity": 4,
+    "order_date": "2026-04-18",
+    "shipping": {
+      "mode": "express",
+      "fee": 750
+    }
+  },
+  {
+    "order_id": "O0044",
+    "cust_id": "C051",
+    "product_id": "P024",
+    "quantity": 2,
+    "order_date": "2026-09-12",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0045",
+    "cust_id": "C043",
+    "product_id": "P016",
+    "quantity": 2,
+    "order_date": "2026-08-19",
+    "shipping": {
+      "mode": "express",
+      "fee": 700
+    }
+  },
+  {
+    "order_id": "O0046",
+    "cust_id": "C026",
+    "product_id": "P018",
+    "quantity": 1,
+    "order_date": "2026-06-13",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0047",
+    "cust_id": "C030",
+    "product_id": "P015",
+    "quantity": 2,
+    "order_date": "2026-08-28",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0048",
+    "cust_id": "C062",
+    "product_id": "P003",
+    "quantity": 1,
+    "order_date": "2026-06-04",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0049",
+    "cust_id": "C040",
+    "product_id": "P006",
+    "quantity": 1,
+    "order_date": "2026-01-28",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0050",
+    "cust_id": "C063",
+    "product_id": "P022",
+    "quantity": 6,
+    "order_date": "2026-02-08",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0051",
+    "cust_id": "C070",
+    "product_id": "P028",
+    "quantity": 2,
+    "order_date": "2026-05-30",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0052",
+    "cust_id": "C038",
+    "product_id": "P008",
+    "quantity": 1,
+    "order_date": "2026-02-02",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0053",
+    "cust_id": "C018",
+    "product_id": "P016",
+    "quantity": 2,
+    "order_date": "2026-09-27",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0054",
+    "cust_id": "C043",
+    "product_id": "P015",
+    "quantity": 2,
+    "order_date": "2026-09-05",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0055",
+    "cust_id": "C002",
+    "product_id": "P019",
+    "quantity": 1,
+    "order_date": "2026-07-28",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0056",
+    "cust_id": "C038",
+    "product_id": "P030",
+    "quantity": 1,
+    "order_date": "2026-03-11",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0057",
+    "cust_id": "C037",
+    "product_id": "P026",
+    "quantity": 1,
+    "order_date": "2026-07-12",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0058",
+    "cust_id": "C013",
+    "product_id": "P040",
+    "quantity": 2,
+    "order_date": "2026-07-30",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0059",
+    "cust_id": "C001",
+    "product_id": "P036",
+    "quantity": 1,
+    "order_date": "2026-02-27",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0060",
+    "cust_id": "C003",
+    "product_id": "P003",
+    "quantity": 1,
+    "order_date": "2026-07-25",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0061",
+    "cust_id": "C999",
+    "product_id": "P002",
+    "quantity": 1,
+    "order_date": "2026-07-07",
+    "shipping": {
+      "mode": "express",
+      "fee": 700
+    }
+  },
+  {
+    "order_id": "O0062",
+    "cust_id": "C003",
+    "product_id": "P038",
+    "quantity": 1,
+    "order_date": "2026-06-08",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0063",
+    "cust_id": "C027",
+    "product_id": "P039",
+    "quantity": 1,
+    "order_date": "2026-09-14",
+    "shipping": {
+      "mode": "express",
+      "fee": 1200
+    }
+  },
+  {
+    "order_id": "O0064",
+    "cust_id": "C030",
+    "product_id": "P003",
+    "quantity": 1,
+    "order_date": "2026-07-27",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0065",
+    "cust_id": "C027",
+    "product_id": "P003",
+    "quantity": 1,
+    "order_date": "2026-06-13",
+    "shipping": {
+      "mode": "standard",
+      "fee": 900
+    }
+  },
+  {
+    "order_id": "O0066",
+    "cust_id": "C069",
+    "product_id": "P031",
+    "quantity": 2,
+    "order_date": "2026-09-09",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0067",
+    "cust_id": "C014",
+    "product_id": "P027",
+    "quantity": 2,
+    "order_date": "2026-05-20",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0068",
+    "cust_id": "C042",
+    "product_id": "P026",
+    "quantity": 2,
+    "order_date": "2026-07-06",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0069",
+    "cust_id": "C001",
+    "product_id": "P012",
+    "quantity": 1,
+    "order_date": "2026-04-13",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0070",
+    "cust_id": "C005",
+    "product_id": "P004",
+    "quantity": 2,
+    "order_date": "2026-01-11",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0071",
+    "cust_id": "C001",
+    "product_id": "P001",
+    "quantity": 2,
+    "order_date": "2026-03-24",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0072",
+    "cust_id": "C060",
+    "product_id": "P006",
+    "quantity": 1,
+    "order_date": "2026-08-13",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0073",
+    "cust_id": "C046",
+    "product_id": "P023",
+    "quantity": 2,
+    "order_date": "2026-09-23",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0074",
+    "cust_id": "C007",
+    "product_id": "P006",
+    "quantity": 1,
+    "order_date": "2026-03-16",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0075",
+    "cust_id": "C007",
+    "product_id": "P033",
+    "quantity": 6,
+    "order_date": "2026-02-21",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0076",
+    "cust_id": "C061",
+    "product_id": "P031",
+    "quantity": 1,
+    "order_date": "2026-08-08",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0077",
+    "cust_id": " C024",
+    "product_id": "P038",
+    "quantity": 1,
+    "order_date": "2026-04-28",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0078",
+    "cust_id": "C070",
+    "product_id": "P005",
+    "quantity": 1,
+    "order_date": "2026-04-03",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0079",
+    "cust_id": "C018",
+    "product_id": "P032",
+    "quantity": 6,
+    "order_date": "2026-03-29",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0080",
+    "cust_id": "C017",
+    "product_id": "P024",
+    "quantity": 5,
+    "order_date": "2026-06-01",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0081",
+    "cust_id": "C015",
+    "product_id": "P019",
+    "quantity": 2,
+    "order_date": "2026-01-16",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0082",
+    "cust_id": "C064",
+    "product_id": "P022",
+    "quantity": 3,
+    "order_date": "2026-04-14",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0083",
+    "cust_id": "C043",
+    "product_id": "P004",
+    "quantity": 2,
+    "order_date": "2026-07-11",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0084",
+    "cust_id": "C031",
+    "product_id": "P022",
+    "quantity": 1,
+    "order_date": "2026-07-26",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0085",
+    "cust_id": "C020",
+    "product_id": "P021",
+    "quantity": 2,
+    "order_date": "2026-04-15",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0086",
+    "cust_id": "C013",
+    "product_id": "P009",
+    "quantity": 2,
+    "order_date": "2026-03-06",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0087",
+    "cust_id": "C022",
+    "product_id": "P025",
+    "quantity": 2,
+    "order_date": "2026-06-28",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0088",
+    "cust_id": "C055",
+    "product_id": "P026",
+    "quantity": 2,
+    "order_date": "2026-08-01",
+    "shipping": {
+      "mode": "standard",
+      "fee": 550
+    }
+  },
+  {
+    "order_id": "O0089",
+    "cust_id": "C004",
+    "product_id": "P040",
+    "quantity": 1,
+    "order_date": "2026-06-01",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0090",
+    "cust_id": "C019",
+    "product_id": "P020",
+    "quantity": 2,
+    "order_date": "2026-09-30",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0091",
+    "cust_id": "C040",
+    "product_id": "P009",
+    "quantity": 2,
+    "order_date": "2026-03-29",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0092",
+    "cust_id": "C063",
+    "product_id": "P002",
+    "quantity": 2,
+    "order_date": "2026-01-27",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0093",
+    "cust_id": "C017",
+    "product_id": "P035",
+    "quantity": 2,
+    "order_date": "2026-05-04",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0094",
+    "cust_id": "C043",
+    "product_id": "P008",
+    "quantity": 1,
+    "order_date": "2026-07-28",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0095",
+    "cust_id": "C008",
+    "product_id": "P007",
+    "quantity": 1,
+    "order_date": "2026-05-04",
+    "shipping": {
+      "mode": "express",
+      "fee": 700
+    }
+  },
+  {
+    "order_id": "O0096",
+    "cust_id": "C020",
+    "product_id": "P022",
+    "quantity": 2,
+    "order_date": "2026-07-20",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0097",
+    "cust_id": "C059",
+    "product_id": "P013",
+    "quantity": 1,
+    "order_date": "2026-09-03",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0098",
+    "cust_id": "C019",
+    "product_id": "P030",
+    "quantity": 2,
+    "order_date": "2026-04-30",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0099",
+    "cust_id": "C019",
+    "product_id": "P007",
+    "quantity": 1,
+    "order_date": "2026-09-19",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0100",
+    "cust_id": "C015",
+    "product_id": "P012",
+    "quantity": 1,
+    "order_date": "2026-04-12",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0101",
+    "cust_id": "C047",
+    "product_id": "P026",
+    "quantity": 1,
+    "order_date": "2026-08-01",
+    "shipping": {
+      "mode": "express",
+      "fee": 700
+    }
+  },
+  {
+    "order_id": "O0102",
+    "cust_id": "C023",
+    "product_id": "P009",
+    "quantity": 1,
+    "order_date": "2026-07-31",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0103",
+    "cust_id": "C053",
+    "product_id": "P039",
+    "quantity": 2,
+    "order_date": "2026-05-12",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0104",
+    "cust_id": "C018",
+    "product_id": "P032",
+    "quantity": 3,
+    "order_date": "2026-09-18",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0105",
+    "cust_id": "C043",
+    "product_id": "P021",
+    "quantity": 1,
+    "order_date": "2026-04-17",
+    "shipping": {
+      "mode": "express",
+      "fee": 700
+    }
+  },
+  {
+    "order_id": "O0106",
+    "cust_id": "C049",
+    "product_id": "P008",
+    "quantity": 1,
+    "order_date": "2026-04-13",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0107",
+    "cust_id": "C008",
+    "product_id": "P028",
+    "quantity": 1,
+    "order_date": "2026-09-10",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0108",
+    "cust_id": "C064",
+    "product_id": "P005",
+    "quantity": 1,
+    "order_date": "2026-03-22",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0109",
+    "cust_id": "C037",
+    "product_id": "P015",
+    "quantity": 1,
+    "order_date": "2026-09-08",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0110",
+    "cust_id": "C056",
+    "product_id": "P022",
+    "quantity": 5,
+    "order_date": "2026-07-11",
+    "shipping": {
+      "mode": "express",
+      "fee": 750
+    }
+  },
+  {
+    "order_id": "O0111",
+    "cust_id": "C055",
+    "product_id": "P035",
+    "quantity": 1,
+    "order_date": "2026-09-02",
+    "shipping": {
+      "mode": "express",
+      "fee": 850
+    }
+  },
+  {
+    "order_id": "O0112",
+    "cust_id": "C035",
+    "product_id": "P014",
+    "quantity": 1,
+    "order_date": "2026-06-19",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0113",
+    "cust_id": "C007",
+    "product_id": "P013",
+    "quantity": 1,
+    "order_date": "2026-01-17",
+    "shipping": {
+      "mode": "express",
+      "fee": 750
+    }
+  },
+  {
+    "order_id": "O0114",
+    "cust_id": "C047",
+    "product_id": "P001",
+    "quantity": 1,
+    "order_date": "2026-06-17",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0115",
+    "cust_id": "C022",
+    "product_id": "P001",
+    "quantity": 2,
+    "order_date": "2026-08-30",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0116",
+    "cust_id": "C037",
+    "product_id": "P035",
+    "quantity": 1,
+    "order_date": "2026-09-04",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0117",
+    "cust_id": "C016",
+    "product_id": "P033",
+    "quantity": 2,
+    "order_date": "2026-06-30",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0118",
+    "cust_id": "C003",
+    "product_id": "P034",
+    "quantity": 1,
+    "order_date": "2026-09-10",
+    "shipping": {
+      "mode": "express",
+      "fee": 750
+    }
+  },
+  {
+    "order_id": "O0119",
+    "cust_id": "C070",
+    "product_id": "P026",
+    "quantity": 6,
+    "order_date": "2026-07-24",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0120",
+    "cust_id": "c031 ",
+    "product_id": "P024",
+    "quantity": 2,
+    "order_date": "2026-03-04",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0121",
+    "cust_id": "C018",
+    "product_id": "P012",
+    "quantity": 1,
+    "order_date": "2026-04-28",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0122",
+    "cust_id": "C051",
+    "product_id": "P014",
+    "quantity": 1,
+    "order_date": "2026-09-12",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0123",
+    "cust_id": "C063",
+    "product_id": "P032",
+    "quantity": 4,
+    "order_date": "2026-01-28",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0124",
+    "cust_id": "C002",
+    "product_id": "P024",
+    "quantity": 3,
+    "order_date": "2026-07-01",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0125",
+    "cust_id": "C052",
+    "product_id": "P034",
+    "quantity": 2,
+    "order_date": "2026-05-31",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0126",
+    "cust_id": "C035",
+    "product_id": "P009",
+    "quantity": 2,
+    "order_date": "2026-09-10",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0127",
+    "cust_id": "C011",
+    "product_id": "P011",
+    "quantity": 5,
+    "order_date": "2026-09-12",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0128",
+    "cust_id": "C060",
+    "product_id": "P026",
+    "quantity": 4,
+    "order_date": "2026-01-25",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0129",
+    "cust_id": "C063",
+    "product_id": "P006",
+    "quantity": 1,
+    "order_date": "2026-04-29",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0130",
+    "cust_id": "C053",
+    "product_id": "P004",
+    "quantity": 2,
+    "order_date": "2026-06-16",
+    "shipping": {
+      "mode": "express",
+      "fee": 750
+    }
+  },
+  {
+    "order_id": "O0131",
+    "cust_id": "C053",
+    "product_id": "P024",
+    "quantity": 4,
+    "order_date": "2026-03-23",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0132",
+    "cust_id": "C008",
+    "product_id": "P022",
+    "quantity": 4,
+    "order_date": "2026-05-20",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0133",
+    "cust_id": "C031",
+    "product_id": "P014",
+    "quantity": 1,
+    "order_date": "2026-09-22",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0134",
+    "cust_id": "C023",
+    "product_id": "P025",
+    "quantity": 2,
+    "order_date": "2026-08-30",
+    "shipping": {
+      "mode": "express",
+      "fee": 750
+    }
+  },
+  {
+    "order_id": "O0135",
+    "cust_id": "C054",
+    "product_id": "P019",
+    "quantity": 2,
+    "order_date": "2026-04-19",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0136",
+    "cust_id": "C042",
+    "product_id": "P003",
+    "quantity": 1,
+    "order_date": "2026-05-09",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0137",
+    "cust_id": "C004",
+    "product_id": "P021",
+    "quantity": 2,
+    "order_date": "2026-08-08",
+    "shipping": {
+      "mode": "express",
+      "fee": 750
+    }
+  },
+  {
+    "order_id": "O0138",
+    "cust_id": "C018",
+    "product_id": "P027",
+    "quantity": 2,
+    "order_date": "2026-08-24",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0139",
+    "cust_id": "C065",
+    "product_id": "P022",
+    "quantity": 4,
+    "order_date": "2026-09-19",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0140",
+    "cust_id": "C051",
+    "product_id": "P023",
+    "quantity": 1,
+    "order_date": "2026-08-02",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0141",
+    "cust_id": "C009",
+    "product_id": "P032",
+    "quantity": 5,
+    "order_date": "2026-09-30",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0142",
+    "cust_id": "C034",
+    "product_id": "P037",
+    "quantity": 2,
+    "order_date": "2026-06-13",
+    "shipping": {
+      "mode": "standard",
+      "fee": 700
+    }
+  },
+  {
+    "order_id": "O0143",
+    "cust_id": "C999",
+    "product_id": "P038",
+    "quantity": 2,
+    "order_date": "2026-08-06",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0144",
+    "cust_id": "C034",
+    "product_id": "P040",
+    "quantity": 2,
+    "order_date": "2026-05-23",
+    "shipping": {
+      "mode": "express",
+      "fee": 1000
+    }
+  },
+  {
+    "order_id": "O0145",
+    "cust_id": "C004",
+    "product_id": "P037",
+    "quantity": 2,
+    "order_date": "2026-07-22",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0146",
+    "cust_id": "C004",
+    "product_id": "P012",
+    "quantity": 1,
+    "order_date": "2026-06-21",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0147",
+    "cust_id": "C068",
+    "product_id": "P002",
+    "quantity": 1,
+    "order_date": "2026-08-17",
+    "shipping": {
+      "mode": "standard",
+      "fee": 700
+    }
+  },
+  {
+    "order_id": "O0148",
+    "cust_id": "C057",
+    "product_id": "P040",
+    "quantity": 1,
+    "order_date": "2026-05-22",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0149",
+    "cust_id": "C068",
+    "product_id": "P034",
+    "quantity": 1,
+    "order_date": "2026-03-23",
+    "shipping": {
+      "mode": "standard",
+      "fee": 700
+    }
+  },
+  {
+    "order_id": "O0150",
+    "cust_id": "C021",
+    "product_id": "P018",
+    "quantity": 2,
+    "order_date": "2026-07-15",
+    "shipping": {
+      "mode": "express",
+      "fee": 1100
+    }
+  },
+  {
+    "order_id": "O0151",
+    "cust_id": "C063",
+    "product_id": "P029",
+    "quantity": 2,
+    "order_date": "2026-08-10",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0152",
+    "cust_id": "C052",
+    "product_id": "P018",
+    "quantity": 1,
+    "order_date": "2026-03-30",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0153",
+    "cust_id": "C016",
+    "product_id": "P028",
+    "quantity": 2,
+    "order_date": "2026-08-08",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0154",
+    "cust_id": "C022",
+    "product_id": "P006",
+    "quantity": 1,
+    "order_date": "2026-07-06",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0155",
+    "cust_id": "C050",
+    "product_id": "P014",
+    "quantity": 1,
+    "order_date": "2026-09-27",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0156",
+    "cust_id": "C041",
+    "product_id": "P029",
+    "quantity": 2,
+    "order_date": "2026-06-08",
+    "shipping": {
+      "mode": "express",
+      "fee": 850
+    }
+  },
+  {
+    "order_id": "O0157",
+    "cust_id": "C047",
+    "product_id": "P012",
+    "quantity": 1,
+    "order_date": "2026-08-11",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0158",
+    "cust_id": "C005",
+    "product_id": "P014",
+    "quantity": 1,
+    "order_date": "2026-04-29",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0159",
+    "cust_id": "C018",
+    "product_id": "P028",
+    "quantity": 2,
+    "order_date": "2026-07-12",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0160",
+    "cust_id": "C022",
+    "product_id": "P011",
+    "quantity": 4,
+    "order_date": "2026-09-14",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0161",
+    "cust_id": "C026",
+    "product_id": "P008",
+    "quantity": 1,
+    "order_date": "2026-06-25",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0162",
+    "cust_id": "C037",
+    "product_id": "P032",
+    "quantity": 1,
+    "order_date": "2026-08-06",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0163",
+    "cust_id": "C018",
+    "product_id": "P040",
+    "quantity": 2,
+    "order_date": "2026-04-11",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0164",
+    "cust_id": "C009",
+    "product_id": "P032",
+    "quantity": 3,
+    "order_date": "2026-04-02",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0165",
+    "cust_id": "C044",
+    "product_id": "P032",
+    "quantity": 5,
+    "order_date": "2026-08-24",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0166",
+    "cust_id": "C014",
+    "product_id": "P032",
+    "quantity": 6,
+    "order_date": "2026-08-12",
+    "shipping": {
+      "mode": "express",
+      "fee": 750
+    }
+  },
+  {
+    "order_id": "O0167",
+    "cust_id": "C044",
+    "product_id": "P010",
+    "quantity": 2,
+    "order_date": "2026-09-30",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0168",
+    "cust_id": "C057",
+    "product_id": "P017",
+    "quantity": 1,
+    "order_date": "2026-06-19",
+    "shipping": {
+      "mode": "express",
+      "fee": 700
+    }
+  },
+  {
+    "order_id": "O0169",
+    "cust_id": "C011",
+    "product_id": "P005",
+    "quantity": 2,
+    "order_date": "2026-07-15",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0170",
+    "cust_id": "C039",
+    "product_id": "P027",
+    "quantity": 1,
+    "order_date": "2026-08-13",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0171",
+    "cust_id": "C039",
+    "product_id": "P022",
+    "quantity": 6,
+    "order_date": "2026-01-28",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0172",
+    "cust_id": "C037",
+    "product_id": "P034",
+    "quantity": 2,
+    "order_date": "2026-07-04",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0173",
+    "cust_id": "C016",
+    "product_id": "P001",
+    "quantity": 1,
+    "order_date": "2026-06-10",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0174",
+    "cust_id": "C010",
+    "product_id": "P024",
+    "quantity": 4,
+    "order_date": "2026-02-28",
+    "shipping": {
+      "mode": "standard",
+      "fee": 700
+    }
+  },
+  {
+    "order_id": "O0175",
+    "cust_id": "C004",
+    "product_id": "P036",
+    "quantity": 6,
+    "order_date": "2026-09-14",
+    "shipping": {
+      "mode": "express",
+      "fee": 750
+    }
+  },
+  {
+    "order_id": "O0176",
+    "cust_id": "C063",
+    "product_id": "P033",
+    "quantity": 6,
+    "order_date": "2026-02-10",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0177",
+    "cust_id": "C056",
+    "product_id": "P005",
+    "quantity": 1,
+    "order_date": "2026-02-10",
+    "shipping": {
+      "mode": "express",
+      "fee": 750
+    }
+  },
+  {
+    "order_id": "O0178",
+    "cust_id": "C046",
+    "product_id": "P019",
+    "quantity": 2,
+    "order_date": "2026-07-20",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0179",
+    "cust_id": "C049",
+    "product_id": "P007",
+    "quantity": 1,
+    "order_date": "2026-06-29",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0180",
+    "cust_id": "C047",
+    "product_id": "P016",
+    "quantity": 1,
+    "order_date": "2026-09-08",
+    "shipping": {
+      "mode": "express",
+      "fee": 700
+    }
+  },
+  {
+    "order_id": "O0181",
+    "cust_id": "C023",
+    "product_id": "P023",
+    "quantity": 3,
+    "order_date": "2026-01-24",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0182",
+    "cust_id": "C023",
+    "product_id": "P005",
+    "quantity": 1,
+    "order_date": "2026-05-30",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0183",
+    "cust_id": "C045",
+    "product_id": "P016",
+    "quantity": 1,
+    "order_date": "2026-08-30",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0184",
+    "cust_id": "C030",
+    "product_id": "P032",
+    "quantity": 6,
+    "order_date": "2026-07-09",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0185",
+    "cust_id": "C051",
+    "product_id": "P037",
+    "quantity": 2,
+    "order_date": "2026-06-17",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0186",
+    "cust_id": "C014",
+    "product_id": "P027",
+    "quantity": 2,
+    "order_date": "2026-07-13",
+    "shipping": {
+      "mode": "express",
+      "fee": 750
+    }
+  },
+  {
+    "order_id": "O0187",
+    "cust_id": "C063",
+    "product_id": "P020",
+    "quantity": 3,
+    "order_date": "2026-09-22",
+    "shipping": {
+      "mode": "express",
+      "fee": 700
+    }
+  },
+  {
+    "order_id": "O0188",
+    "cust_id": "C037",
+    "product_id": "P039",
+    "quantity": 1,
+    "order_date": "2026-09-21",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0189",
+    "cust_id": "C049",
+    "product_id": "P034",
+    "quantity": 2,
+    "order_date": "2026-07-20",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0190",
+    "cust_id": "c019",
+    "product_id": "P021",
+    "quantity": 1,
+    "order_date": "2026-09-05",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0191",
+    "cust_id": "C059",
+    "product_id": "P005",
+    "quantity": 2,
+    "order_date": "2026-04-25",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0192",
+    "cust_id": "C047",
+    "product_id": "P026",
+    "quantity": 1,
+    "order_date": "2026-07-01",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0193",
+    "cust_id": "C049",
+    "product_id": "P002",
+    "quantity": 2,
+    "order_date": "2026-08-27",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0194",
+    "cust_id": "C022",
+    "product_id": "P027",
+    "quantity": 2,
+    "order_date": "2026-08-21",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0195",
+    "cust_id": "C017",
+    "product_id": "P020",
+    "quantity": 6,
+    "order_date": "2026-06-24",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0196",
+    "cust_id": "C063",
+    "product_id": "P040",
+    "quantity": 1,
+    "order_date": "2026-05-24",
+    "shipping": {
+      "mode": "express",
+      "fee": 700
+    }
+  },
+  {
+    "order_id": "O0197",
+    "cust_id": "C004",
+    "product_id": "P032",
+    "quantity": 3,
+    "order_date": "2026-07-28",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0198",
+    "cust_id": "C052",
+    "product_id": "P013",
+    "quantity": 1,
+    "order_date": "2026-09-27",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0199",
+    "cust_id": "C011",
+    "product_id": "P035",
+    "quantity": 1,
+    "order_date": "2026-06-11",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0200",
+    "cust_id": "C037",
+    "product_id": "P005",
+    "quantity": 2,
+    "order_date": "2026-06-28",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0201",
+    "cust_id": "C031",
+    "product_id": "P017",
+    "quantity": 1,
+    "order_date": "2026-01-28",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0202",
+    "cust_id": "C057",
+    "product_id": "P040",
+    "quantity": 2,
+    "order_date": "2026-08-13",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0203",
+    "cust_id": "C015",
+    "product_id": "P018",
+    "quantity": 1,
+    "order_date": "2026-07-08",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0204",
+    "cust_id": "C054",
+    "product_id": "P008",
+    "quantity": 1,
+    "order_date": "2026-06-15",
+    "shipping": {
+      "mode": "express",
+      "fee": 750
+    }
+  },
+  {
+    "order_id": "O0205",
+    "cust_id": "C061",
+    "product_id": "P023",
+    "quantity": 4,
+    "order_date": "2026-09-03",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0206",
+    "cust_id": "C068",
+    "product_id": "P010",
+    "quantity": 2,
+    "order_date": "2026-09-04",
+    "shipping": {
+      "mode": "standard",
+      "fee": 700
+    }
+  },
+  {
+    "order_id": "O0207",
+    "cust_id": "C040",
+    "product_id": "P005",
+    "quantity": 1,
+    "order_date": "2026-03-21",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0208",
+    "cust_id": "C002",
+    "product_id": "P012",
+    "quantity": 2,
+    "order_date": "2026-08-13",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0209",
+    "cust_id": "C045",
+    "product_id": "P036",
+    "quantity": 1,
+    "order_date": "2026-09-04",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0210",
+    "cust_id": "C050",
+    "product_id": "P030",
+    "quantity": 2,
+    "order_date": "2026-07-31",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0211",
+    "cust_id": "C067",
+    "product_id": "P025",
+    "quantity": 2,
+    "order_date": "2026-07-24",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0212",
+    "cust_id": "C054",
+    "product_id": "P008",
+    "quantity": 1,
+    "order_date": "2026-06-10",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0213",
+    "cust_id": "C047",
+    "product_id": "P021",
+    "quantity": 2,
+    "order_date": "2026-07-17",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0214",
+    "cust_id": "C002",
+    "product_id": "P024",
+    "quantity": 3,
+    "order_date": "2026-08-01",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0215",
+    "cust_id": "C026",
+    "product_id": "P027",
+    "quantity": 2,
+    "order_date": "2026-06-10",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0216",
+    "cust_id": "C068",
+    "product_id": "P033",
+    "quantity": 3,
+    "order_date": "2026-04-27",
+    "shipping": {
+      "mode": "express",
+      "fee": 1000
+    }
+  },
+  {
+    "order_id": "O0217",
+    "cust_id": "C025",
+    "product_id": "P017",
+    "quantity": 1,
+    "order_date": "2026-08-28",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0218",
+    "cust_id": "C062",
+    "product_id": "P005",
+    "quantity": 2,
+    "order_date": "2026-07-19",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0219",
+    "cust_id": "C027",
+    "product_id": "P027",
+    "quantity": 2,
+    "order_date": "2026-01-26",
+    "shipping": {
+      "mode": "standard",
+      "fee": 900
+    }
+  },
+  {
+    "order_id": "O0220",
+    "cust_id": "C019",
+    "product_id": "P001",
+    "quantity": 1,
+    "order_date": "2026-09-14",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0221",
+    "cust_id": "C023",
+    "product_id": "P009",
+    "quantity": 1,
+    "order_date": "2026-04-19",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0222",
+    "cust_id": "C999",
+    "product_id": "P022",
+    "quantity": 1,
+    "order_date": "2026-06-14",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0223",
+    "cust_id": "C064",
+    "product_id": "P032",
+    "quantity": 4,
+    "order_date": "2026-06-16",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0224",
+    "cust_id": "C046",
+    "product_id": "P020",
+    "quantity": 3,
+    "order_date": "2026-08-10",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0225",
+    "cust_id": "C004",
+    "product_id": "P008",
+    "quantity": 1,
+    "order_date": "2026-09-28",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0226",
+    "cust_id": "C024",
+    "product_id": "P040",
+    "quantity": 1,
+    "order_date": "2026-09-12",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0227",
+    "cust_id": "C026",
+    "product_id": "P009",
+    "quantity": 2,
+    "order_date": "2026-06-14",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0228",
+    "cust_id": "C038",
+    "product_id": "P021",
+    "quantity": 1,
+    "order_date": "2026-05-25",
+    "shipping": {
+      "mode": "express",
+      "fee": 700
+    }
+  },
+  {
+    "order_id": "O0229",
+    "cust_id": "C017",
+    "product_id": "P008",
+    "quantity": 1,
+    "order_date": "2026-07-24",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0230",
+    "cust_id": "C068",
+    "product_id": "P033",
+    "quantity": 4,
+    "order_date": "2026-04-27",
+    "shipping": {
+      "mode": "standard",
+      "fee": 700
+    }
+  },
+  {
+    "order_id": "O0231",
+    "cust_id": "C065",
+    "product_id": "P020",
+    "quantity": 4,
+    "order_date": "2026-02-12",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0232",
+    "cust_id": "C063",
+    "product_id": "P013",
+    "quantity": 1,
+    "order_date": "2026-03-16",
+    "shipping": {
+      "mode": "express",
+      "fee": 700
+    }
+  },
+  {
+    "order_id": "O0233",
+    "cust_id": "C023",
+    "product_id": "P018",
+    "quantity": 2,
+    "order_date": "2026-03-15",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0234",
+    "cust_id": "C067",
+    "product_id": "P031",
+    "quantity": 1,
+    "order_date": "2026-05-12",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0235",
+    "cust_id": "C061",
+    "product_id": "P018",
+    "quantity": 2,
+    "order_date": "2026-05-17",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0236",
+    "cust_id": "C007",
+    "product_id": "P037",
+    "quantity": 2,
+    "order_date": "2026-05-27",
+    "shipping": {
+      "mode": "express",
+      "fee": 750
+    }
+  },
+  {
+    "order_id": "O0237",
+    "cust_id": "C022",
+    "product_id": "P020",
+    "quantity": 2,
+    "order_date": "2026-09-14",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0238",
+    "cust_id": "C041",
+    "product_id": "P014",
+    "quantity": 1,
+    "order_date": "2026-04-07",
+    "shipping": {
+      "mode": "standard",
+      "fee": 550
+    }
+  },
+  {
+    "order_id": "O0239",
+    "cust_id": "C013",
+    "product_id": "P033",
+    "quantity": 2,
+    "order_date": "2026-09-22",
+    "shipping": {
+      "mode": "express",
+      "fee": 750
+    }
+  },
+  {
+    "order_id": "O0240",
+    "cust_id": "C040",
+    "product_id": "P040",
+    "quantity": 2,
+    "order_date": "2026-09-04",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0241",
+    "cust_id": "C040",
+    "product_id": "P005",
+    "quantity": 2,
+    "order_date": "2026-07-19",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0242",
+    "cust_id": "C064",
+    "product_id": "P005",
+    "quantity": 1,
+    "order_date": "2026-05-11",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0243",
+    "cust_id": "C021",
+    "product_id": "P002",
+    "quantity": 2,
+    "order_date": "2026-09-07",
+    "shipping": {
+      "mode": "express",
+      "fee": 1100
+    }
+  },
+  {
+    "order_id": "O0244",
+    "cust_id": "C050",
+    "product_id": "P005",
+    "quantity": 1,
+    "order_date": "2026-09-06",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0245",
+    "cust_id": "C052",
+    "product_id": "P012",
+    "quantity": 2,
+    "order_date": "2026-06-27",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0246",
+    "cust_id": "C048",
+    "product_id": "P040",
+    "quantity": 1,
+    "order_date": "2026-06-22",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0247",
+    "cust_id": "C011",
+    "product_id": "P004",
+    "quantity": 2,
+    "order_date": "2026-03-20",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0248",
+    "cust_id": "C053",
+    "product_id": "P023",
+    "quantity": 6,
+    "order_date": "2026-08-16",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0249",
+    "cust_id": "C003",
+    "product_id": "P021",
+    "quantity": 2,
+    "order_date": "2026-03-10",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0250",
+    "cust_id": "c070",
+    "product_id": "P015",
+    "quantity": 1,
+    "order_date": "2026-02-16",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0251",
+    "cust_id": "C005",
+    "product_id": "P029",
+    "quantity": 1,
+    "order_date": "2026-06-17",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0252",
+    "cust_id": "C044",
+    "product_id": "P024",
+    "quantity": 3,
+    "order_date": "2026-08-17",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0253",
+    "cust_id": "C023",
+    "product_id": "P014",
+    "quantity": 1,
+    "order_date": "2026-05-21",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0254",
+    "cust_id": "C031",
+    "product_id": "P004",
+    "quantity": 1,
+    "order_date": "2026-03-22",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0255",
+    "cust_id": "C046",
+    "product_id": "P017",
+    "quantity": 1,
+    "order_date": "2026-08-28",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0256",
+    "cust_id": "C023",
+    "product_id": "P015",
+    "quantity": 1,
+    "order_date": "2026-09-19",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0257",
+    "cust_id": "C028",
+    "product_id": "P001",
+    "quantity": 2,
+    "order_date": "2026-01-06",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0258",
+    "cust_id": "C016",
+    "product_id": "P040",
+    "quantity": 1,
+    "order_date": "2026-05-24",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0259",
+    "cust_id": "C050",
+    "product_id": "P021",
+    "quantity": 1,
+    "order_date": "2026-06-09",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0260",
+    "cust_id": "C032",
+    "product_id": "P017",
+    "quantity": 1,
+    "order_date": "2026-05-30",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0261",
+    "cust_id": "C042",
+    "product_id": "P023",
+    "quantity": 1,
+    "order_date": "2026-06-17",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0262",
+    "cust_id": "C049",
+    "product_id": "P040",
+    "quantity": 1,
+    "order_date": "2026-09-02",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0263",
+    "cust_id": "C013",
+    "product_id": "P030",
+    "quantity": 1,
+    "order_date": "2026-04-14",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0264",
+    "cust_id": "C013",
+    "product_id": "P013",
+    "quantity": 1,
+    "order_date": "2026-08-19",
+    "shipping": {
+      "mode": "express",
+      "fee": 750
+    }
+  },
+  {
+    "order_id": "O0265",
+    "cust_id": "C034",
+    "product_id": "P029",
+    "quantity": 2,
+    "order_date": "2026-06-06",
+    "shipping": {
+      "mode": "standard",
+      "fee": 700
+    }
+  },
+  {
+    "order_id": "O0266",
+    "cust_id": "C055",
+    "product_id": "P033",
+    "quantity": 1,
+    "order_date": "2026-07-06",
+    "shipping": {
+      "mode": "standard",
+      "fee": 550
+    }
+  },
+  {
+    "order_id": "O0267",
+    "cust_id": "C055",
+    "product_id": "P004",
+    "quantity": 2,
+    "order_date": "2026-08-28",
+    "shipping": {
+      "mode": "standard",
+      "fee": 550
+    }
+  },
+  {
+    "order_id": "O0268",
+    "cust_id": "C029",
+    "product_id": "P031",
+    "quantity": 2,
+    "order_date": "2026-04-24",
+    "shipping": {
+      "mode": "express",
+      "fee": 700
+    }
+  },
+  {
+    "order_id": "O0269",
+    "cust_id": "C032",
+    "product_id": "P038",
+    "quantity": 1,
+    "order_date": "2026-06-29",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0270",
+    "cust_id": "C032",
+    "product_id": "P030",
+    "quantity": 1,
+    "order_date": "2026-09-03",
+    "shipping": {
+      "mode": "express",
+      "fee": 750
+    }
+  },
+  {
+    "order_id": "O0271",
+    "cust_id": "C069",
+    "product_id": "P001",
+    "quantity": 1,
+    "order_date": "2026-07-31",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0272",
+    "cust_id": "C022",
+    "product_id": "P029",
+    "quantity": 2,
+    "order_date": "2026-06-28",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0273",
+    "cust_id": "C038",
+    "product_id": "P018",
+    "quantity": 2,
+    "order_date": "2026-03-27",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0274",
+    "cust_id": "C030",
+    "product_id": "P027",
+    "quantity": 1,
+    "order_date": "2026-07-14",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0275",
+    "cust_id": "C007",
+    "product_id": "P019",
+    "quantity": 1,
+    "order_date": "2026-09-12",
+    "shipping": {
+      "mode": "express",
+      "fee": 750
+    }
+  },
+  {
+    "order_id": "O0276",
+    "cust_id": "C013",
+    "product_id": "P018",
+    "quantity": 1,
+    "order_date": "2026-04-01",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0277",
+    "cust_id": "C015",
+    "product_id": "P021",
+    "quantity": 1,
+    "order_date": "2026-02-12",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0278",
+    "cust_id": "C046",
+    "product_id": "P031",
+    "quantity": 2,
+    "order_date": "2026-08-07",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0279",
+    "cust_id": "C048",
+    "product_id": "P010",
+    "quantity": 2,
+    "order_date": "2026-05-13",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0280",
+    "cust_id": "C013",
+    "product_id": "P034",
+    "quantity": 2,
+    "order_date": "2026-04-14",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0281",
+    "cust_id": "C022",
+    "product_id": "P038",
+    "quantity": 1,
+    "order_date": "2026-09-28",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0282",
+    "cust_id": "C005",
+    "product_id": "P039",
+    "quantity": 1,
+    "order_date": "2026-05-03",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0283",
+    "cust_id": "C061",
+    "product_id": "P022",
+    "quantity": 4,
+    "order_date": "2026-05-21",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0284",
+    "cust_id": "C052",
+    "product_id": "P004",
+    "quantity": 1,
+    "order_date": "2026-07-26",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0285",
+    "cust_id": "C065",
+    "product_id": "P025",
+    "quantity": 2,
+    "order_date": "2026-05-22",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0286",
+    "cust_id": "C061",
+    "product_id": "P033",
+    "quantity": 2,
+    "order_date": "2026-09-18",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0287",
+    "cust_id": "C017",
+    "product_id": "P030",
+    "quantity": 2,
+    "order_date": "2026-08-20",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0288",
+    "cust_id": "C026",
+    "product_id": "P019",
+    "quantity": 1,
+    "order_date": "2026-06-27",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  },
+  {
+    "order_id": "O0289",
+    "cust_id": "C056",
+    "product_id": "P025",
+    "quantity": 1,
+    "order_date": "2026-04-07",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0290",
+    "cust_id": "C034",
+    "product_id": "P029",
+    "quantity": 2,
+    "order_date": "2026-07-08",
+    "shipping": {
+      "mode": "standard",
+      "fee": 700
+    }
+  },
+  {
+    "order_id": "O0291",
+    "cust_id": "C038",
+    "product_id": "P007",
+    "quantity": 1,
+    "order_date": "2026-06-22",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0292",
+    "cust_id": "C068",
+    "product_id": "P031",
+    "quantity": 1,
+    "order_date": "2026-05-04",
+    "shipping": {
+      "mode": "standard",
+      "fee": 700
+    }
+  },
+  {
+    "order_id": "O0293",
+    "cust_id": "C062",
+    "product_id": "P019",
+    "quantity": 1,
+    "order_date": "2026-07-12",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0294",
+    "cust_id": "C052",
+    "product_id": "P013",
+    "quantity": 1,
+    "order_date": "2026-01-12",
+    "shipping": {
+      "mode": "standard",
+      "fee": 400
+    }
+  },
+  {
+    "order_id": "O0295",
+    "cust_id": "C042",
+    "product_id": "P017",
+    "quantity": 1,
+    "order_date": "2026-07-25",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0296",
+    "cust_id": "C013",
+    "product_id": "P008",
+    "quantity": 1,
+    "order_date": "2026-09-21",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0297",
+    "cust_id": "C032",
+    "product_id": "P014",
+    "quantity": 1,
+    "order_date": "2026-02-24",
+    "shipping": {
+      "mode": "standard",
+      "fee": 450
+    }
+  },
+  {
+    "order_id": "O0298",
+    "cust_id": "C025",
+    "product_id": "P004",
+    "quantity": 2,
+    "order_date": "2026-05-01",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0299",
+    "cust_id": "C042",
+    "product_id": "P037",
+    "quantity": 1,
+    "order_date": "2026-07-14",
+    "shipping": {
+      "mode": "express",
+      "fee": 800
+    }
+  },
+  {
+    "order_id": "O0300",
+    "cust_id": "C015",
+    "product_id": "P027",
+    "quantity": 2,
+    "order_date": "2026-01-15",
+    "shipping": {
+      "mode": "standard",
+      "fee": 500
+    }
+  }
+]

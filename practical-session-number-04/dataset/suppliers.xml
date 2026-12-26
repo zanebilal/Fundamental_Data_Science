@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<suppliers>
+  <supplier id="S01">
+    <name>TechDistrib Alger</name>
+    <city>Alger</city>
+    <category>Informatique</category>
+    <delivery_days>3</delivery_days>
+    <min_order_da>20000</min_order_da>
+  </supplier>
+  <supplier id="S02">
+    <name>TéléPlus Distribution</name>
+    <city>Sétif</city>
+    <category>Téléphonie</category>
+    <delivery_days>2</delivery_days>
+    <min_order_da>15000</min_order_da>
+  </supplier>
+  <supplier id="S03">
+    <name>ElectroMaison Oran</name>
+    <city>Oran</city>
+    <category>Électroménager</category>
+    <delivery_days>5</delivery_days>
+    <min_order_da>50000</min_order_da>
+  </supplier>
+  <supplier id="S04">
+    <name>Papeterie du Centre</name>
+    <city>Constantine</city>
+    <category>Papeterie</category>
+    <delivery_days>2</delivery_days>
+    <min_order_da>5000</min_order_da>
+  </supplier>
+  <supplier id="S05">
+    <name>Mode &amp; Style Béjaïa</name>
+    <city>Béjaïa</city>
+    <category>Mode</category>
+    <delivery_days>4</delivery_days>
+    <min_order_da>10000</min_order_da>
+  </supplier>
+  <supplier id="S06">
+    <name>Maison Confort Annaba</name>
+    <city>Annaba</city>
+    <category>Maison</category>
+    <delivery_days>6</delivery_days>
+    <min_order_da>30000</min_order_da>
+  </supplier>
+  <supplier id="S07">
+    <name>AgroAliment Batna</name>
+    <city>Batna</city>
+    <category>Alimentation</category>
+    <delivery_days>1</delivery_days>
+    <min_order_da>8000</min_order_da>
+  </supplier>
+</suppliers>
