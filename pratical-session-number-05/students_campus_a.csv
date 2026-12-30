@@ -1,0 +1,23 @@
+id_etudiant;nom_complet;filiere;email;telephone;date_naissance;date_inscription;moyenne;mention
+E001;  benali amine ;informatique;amine.benali@gmail.com;0555123456;12/03/2004;05/09/2025;14.5;bien
+E002;BOUDIAF SARA;Mathématiques;sara.boudiaf@univ-setif.dz;+213 661 23 45 67;21/07/2005;06/09/2025;16.25;Très Bien
+E003;Merabet  Yacine;ELECTRONIQUE;Yacine.Merabet@Gmail.com;0770-12-34-56;05/11/2003;07/09/2025;12.0;Assez Bien
+E004;Khelifi Lina;Informatique;lina.khelifi@gmail.com;0550987654;30/01/2004;07/09/2025;15.75;Bien
+E005;hamdi Karim;Génie Civil;;0662345678;17/05/2005;08/09/2025;11.5;Passable
+E006;Zerrouki Nadia;Biologie;nadia.zerrouki@univ;0773456789;09/09/2004;08/09/2025;13.0;Assez bien
+E007;Bouchama Rayan;informatique;rayan.bouchama@gmail.com;0551;25/02/2003;09/09/2025;145;
+E008;Cherif Imane;Mathematiques;imane.cherif@gmail.com;;01/12/2005;09/09/2025;17.0;Tres Bien
+E009;Slimani Walid;Électronique;walid.slimani@univ-setif.dz;213557891234;14/08/2002;10/09/2025;10.5;Passable
+E010;Larbi Meriem;Biologie;meriem.larbi@gmail.com;0664567890;03/06/2004;10/09/2025;14.0;BIEN
+E011;Taleb Anis;Génie Civil;anis.taleb#gmail.com;0775678901;18/04/2005;11/09/2025;9.75;Ajourné
+E012;Ouali Sofia;Informatique;sofia.ouali@gmail.com;0556789012;27/10/2004;11/09/2025;;
+E013;Brahimi Adel;Mathématiques;;;07/07/2003;12/09/2025;12.5;Assez Bien
+E014;  Guerroudj Hana;Biologie;hana.guerroudj@gmail.com;0667890123;15/01/2005;12/09/2025;-3;
+E015;Rahmani Zakaria;Electronique;zakaria.rahmani@gmail.com;0558901234;22/12/2004;13/09/2025;13.25;assez bien
+E016;Ait Ahmed Dounia;Informatique;dounia.aitahmed@gmail.com;0779012345;11/02/2006;13/09/2025;18.0;Très Bien
+E017;Messaoudi Bilal;Génie Civil;bilal.messaoudi@gmail.com;0550123789;30/09/2003;14/09/2025;11.0;Passable
+E018;Kaci Yasmine;Mathématiques;yasmine.kaci@gmail.com;0661239876;10/03/2005;14/09/2025;15.0;Bien
+;Mansour Rachid;Informatique;rachid.mansour@gmail.com;0557001122;01/10/2004;15/09/2025;15.0;Bien
+E036;Hamidi Soumia;Architecture;soumia.hamidi@gmail.com;0668001133;09/05/2004;15/09/2025;13.5;Assez Bien
+E001;  benali amine ;informatique;amine.benali@gmail.com;0555123456;12/03/2004;05/09/2025;14.5;bien
+E010;Larbi Meriem;Biologie;meriem.larbi@gmail.com;0664567890;03/06/2004;10/09/2025;14.0;BIEN
